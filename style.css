@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: skyblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* กล่องการ์ดสินค้า */
+.product-card {
+    width: 260px;
+    background-color: whitesmoke;
+    border-radius: 12px;
+    padding: 16px;                 /* ระยะห่างภายใน */
+    margin: 10px;                  /* ระยะห่างภายนอก */
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* รูปภาพสินค้า */
+.product-image {
+    width: 100%;
+    border-radius: 8px;           /* ขอบมนเล็กน้อย */
+    margin-bottom: 12px;
+}
+
+/* ชื่อสินค้า */
+.product-title {
+    font-size: 18px;              /* ขนาดตัวอักษร */
+    color: #333;
+    margin: 6px 0;
+}
+
+/* ราคา */
+.product-price {
+    font-size: 20px;              /* ขนาดใหญ่ขึ้น */
+    font-weight: bold;            /* ตัวหนา */
+    color: #e53935;
+    margin-bottom: 14px;
+}
+
+/* ปุ่มเพิ่มลงตะกร้า */
+.add-to-cart-btn {
+    width: 100%;
+    background-color: orange;    /* สีสันสดใส */
+    color: black;               /* สีตัวอักษรตัดกัน */
+    padding: 10px;
+    border: none;                 /* ไม่มีเส้นขอบ */
+    border-radius: 8px;           /* ขอบมน */
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+/* เอฟเฟกต์ hover */
+.add-to-cart-btn:hover {
+    background-color: #fb8c00;    /* สีเข้มขึ้น */
+    transform: scale(1.03);
+}
+body {
+    background-color: white !important;
+}
